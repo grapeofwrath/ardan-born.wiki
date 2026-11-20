@@ -8,6 +8,7 @@
 
 **Items**
 - [[Arkenstone Armor|Arkenstone-Armor]]
+- [[Spear of the Havens|Spear-of-the-Havens]]
 
 **Reference**
 - [[Commands]]

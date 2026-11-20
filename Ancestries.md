@@ -54,15 +54,15 @@ Grey and green Elves of the forest realms. Light of foot, silent in the wood, de
 
 ## Teleri (Sea Elf)
 
-Elves of the Havens and the shore, shipwrights who sing to the waves. The sea is a second home.
+Elves of the Havens and the shore, shipwrights who sing to the waves. The sea is a second home: it gives up its treasures to them, and its fury fills them in battle.
 
 **Impact:** Medium · **Icon:** `nautilus_shell` · **File:** `teleri.json`
 
 | Power | What it does | From |
 |---|---|---|
 | [Aqua Affinity](Powers#aqua-affinity) | You may break blocks underwater as others do on land. | [Origins-Reborn](https://modrinth.com/plugin/origins-reborn) |
-| [Fins](Powers#fins) | Your underwater speed is increased. | [Origins-Reborn](https://modrinth.com/plugin/origins-reborn) |
-| [Clear Sight](Powers#clear-sight) | Your vision underwater is perfect. | [Origins-Reborn](https://modrinth.com/plugin/origins-reborn) |
+| [Pearls of Alqualondë](Powers#pearls-of-alqualondë) | The sea gives up its treasures to the Teleri. While you hold a fishing rod you have Luck, and each catch has a 25% chance to bring up a second. | ArdanBorn |
+| [Tide's Fury](Powers#tides-fury) | The strength of the sea is in you. While you stand in water or rain, your melee and trident hits deal 25% more damage. | ArdanBorn |
 | [Breath of the Sea](Powers#breath-of-the-sea) | The Teleri are born of the shore. Your breath lasts about three times as long underwater. | ArdanBorn |
 
 ## Peredhil (Half-elf)
@@ -80,13 +80,13 @@ Of Elven and Mortal blood, like Elrond and Elros. Swift of step and swifter in t
 
 ## Naugrim (Dwarf)
 
-Stubborn children of Aulë, made to endure. Hard as the stone they delve, at home in the deep places and unmoved by fire.
+Stubborn children of Aulë, made to endure. Deadly with the axe, at home in the deep places and unmoved by fire.
 
 **Impact:** Medium · **Icon:** `iron_pickaxe` · **File:** `naugrim.json`
 
 | Power | What it does | From |
 |---|---|---|
-| [Sturdy Skin](Powers#sturdy-skin) | Even without wearing armor, your skin provides natural protection. | [Origins-Reborn](https://modrinth.com/plugin/origins-reborn) |
+| [Axe of Durin](Powers#axe-of-durin) | Dwarves fight best with the axe. Your axe blows deal 20% more damage and briefly slow your foe. | ArdanBorn |
 | [Delver's Instinct](Powers#delvers-instinct) | In deep, unlit tunnels (below sea level, out of the sky's light) you gain Haste and can see by the touch of stone. | ArdanBorn |
 | [Forge-hardened](Powers#forge-hardened) | Long years at the forge have toughened you. You take 40% less damage from fire, lava and hot floors. | ArdanBorn |
 | [Careful Miner](Powers#careful-miner) | Your care and mastery in the art of extracting minerals results in a much higher yield from ores than other creatures. | [Origins-Fantasy](https://modrinth.com/plugin/origins-fantasy) |

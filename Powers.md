@@ -24,6 +24,12 @@ You may break blocks underwater as others do on land.
 
 `origins:aqua_affinity` · from [Origins-Reborn](https://modrinth.com/plugin/origins-reborn) · used by [Teleri (Sea Elf)](Ancestries#teleri-sea-elf)
 
+### Axe of Durin
+
+Dwarves fight best with the axe. Your axe blows deal 20% more damage and briefly slow your foe.
+
+`ardanborn:axe_of_durin` · from ArdanBorn · used by [Naugrim (Dwarf)](Ancestries#naugrim-dwarf)
+
 ### Backstab
 
 Melee hits from behind your target deal 35% more damage.
@@ -66,12 +72,6 @@ Your care and mastery in the art of extracting minerals results in a much higher
 
 `fantasyorigins:fortune_increaser` · from [Origins-Fantasy](https://modrinth.com/plugin/origins-fantasy) · used by [Naugrim (Dwarf)](Ancestries#naugrim-dwarf)
 
-### Clear Sight
-
-Your vision underwater is perfect.
-
-`origins:water_vision` · from [Origins-Reborn](https://modrinth.com/plugin/origins-reborn) · used by [Teleri (Sea Elf)](Ancestries#teleri-sea-elf)
-
 ### Cleave
 
 Sword and axe blows carry through: a hostile mob next to your target takes half the damage.
@@ -101,12 +101,6 @@ Elven craft endures. Your tools, weapons and armor have a 40% chance to take no 
 Arrows you shoot are never used up.
 
 `monsterorigins:infinite_arrows` · from [Origins-Monsters](https://modrinth.com/plugin/origins-monsters) · used by [Ranger](Classes#ranger)
-
-### Fins
-
-Your underwater speed is increased.
-
-`origins:swim_speed` · from [Origins-Reborn](https://modrinth.com/plugin/origins-reborn) · used by [Teleri (Sea Elf)](Ancestries#teleri-sea-elf)
 
 ### First Strike
 
@@ -228,6 +222,12 @@ You can slightly see in the dark when not in water.
 
 `origins:cat_vision` · from [Origins-Reborn](https://modrinth.com/plugin/origins-reborn) · used by [Noldor (High Elf)](Ancestries#noldor-high-elf), [Uruk-hai (Orc)](Ancestries#uruk-hai-orc)
 
+### Pearls of Alqualondë
+
+The sea gives up its treasures to the Teleri. While you hold a fishing rod you have Luck, and each catch has a 25% chance to bring up a second.
+
+`ardanborn:pearls_of_alqualonde` · from ArdanBorn · used by [Teleri (Sea Elf)](Ancestries#teleri-sea-elf)
+
 ### Potion Master
 
 Potions you drink and throw are much stronger.
@@ -300,12 +300,6 @@ You are strong enough to break natural stones without using a pickaxe.
 
 `origins:strong_arms` · from [Origins-Reborn](https://modrinth.com/plugin/origins-reborn) · used by [Uruk-hai (Orc)](Ancestries#uruk-hai-orc)
 
-### Sturdy Skin
-
-Even without wearing armor, your skin provides natural protection.
-
-`origins:natural_armor` · from [Origins-Reborn](https://modrinth.com/plugin/origins-reborn) · used by [Naugrim (Dwarf)](Ancestries#naugrim-dwarf)
-
 ### Swift Messenger
 
 Like Glorfindel riding for the Ford: horses, donkeys and mules you ride run faster and take no fall damage.
@@ -323,6 +317,12 @@ You are a little bit quicker on foot than others.
 Your hide is tough enough that arrows do much less damage to you.
 
 `fantasyorigins:strong_skin` · from [Origins-Fantasy](https://modrinth.com/plugin/origins-fantasy) · used by [Defender](Classes#defender)
+
+### Tide's Fury
+
+The strength of the sea is in you. While you stand in water or rain, your melee and trident hits deal 25% more damage.
+
+`ardanborn:tides_fury` · from ArdanBorn · used by [Teleri (Sea Elf)](Ancestries#teleri-sea-elf)
 
 ### Undying Body
 
