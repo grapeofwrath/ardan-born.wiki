@@ -42,7 +42,7 @@ The armor becomes an Arkenstone piece. Each piece therefore comes in two tiers, 
 
 In vanilla, only leather boots can walk on powder snow. So Arkenstone boots are **leather boots with the full diamond or netherite stats**: armor, toughness, durability, enchantability and repair material. Netherite boots also survive fire and lava, like other netherite gear.
 
-- They start dyed dark brown, and can be re-dyed like any leather armor.
+- They start dyed dark brown (diamond) or gold (netherite), and can be re-dyed like any leather armor. Upgrading to netherite turns the default brown gold, but keeps a color you chose yourself.
 - Repair them with diamonds or netherite ingots, or another Arkenstone boot of the same tier. Plain leather boots don't work.
 - Upgrade diamond to netherite at a smithing table with a netherite upgrade template and a netherite ingot, as usual.
 - A resource pack can give them their own look via `custom_model_data` string `arkenstone`.
