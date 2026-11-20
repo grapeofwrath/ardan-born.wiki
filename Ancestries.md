@@ -23,12 +23,12 @@ Mortal Men, whose short lives are filled with courage and change. Quick to learn
 |---|---|---|
 | [Gift of Men](Powers#gift-of-men) | Men are quick to learn and adapt. You gain 25% more experience from all sources. | ArdanBorn |
 | [Hope Unquenched](Powers#hope-unquenched) | When a blow would leave you below 30% health, you gain Resistance and Regeneration for 8 seconds. Once every 90 seconds. | ArdanBorn |
-| [Slender Body](Powers#slender-body) | You can reach blocks and entities further away. | [Origins-Reborn](https://modrinth.com/plugin/origins-reborn) |
+| [Long Reach](Powers#long-reach) | You can reach blocks and entities further away than others can. | [Origins-Reborn](https://modrinth.com/plugin/origins-reborn) |
 | [Strong Ankles](Powers#strong-ankles) | You are able to jump higher by jumping while sprinting. | [Origins-Reborn](https://modrinth.com/plugin/origins-reborn) |
 
 ## Noldor (High Elf)
 
-The Deep Elves who beheld the Light of the Two Trees. Keen of sight, untouched by sickness, and masters of lore and craft.
+The Deep Elves who beheld the Light of the Two Trees. Keen of sight, untouched by sickness, masters of lore, and makers of things that endure.
 
 **Impact:** Low · **Icon:** `amethyst_shard` · **File:** `noldor.json`
 
@@ -37,20 +37,20 @@ The Deep Elves who beheld the Light of the Two Trees. Keen of sight, untouched b
 | [Nocturnal](Powers#nocturnal) | You can slightly see in the dark when not in water. | [Origins-Reborn](https://modrinth.com/plugin/origins-reborn) |
 | [Undying Body](Powers#undying-body) | The Eldar do not sicken as Men do. You are immune to Poison and Hunger effects. | ArdanBorn |
 | [Deep Lore](Powers#deep-lore) | The Noldor are masters of craft and lore. Enchanting costs you one fewer experience level. | ArdanBorn |
-| [Chime](Powers#chime) | You can absorb the chime of amethyst shards to regenerate health. | [Origins-Fantasy](https://modrinth.com/plugin/origins-fantasy) |
+| [Elven-wrought](Powers#elven-wrought) | Elven craft endures. Your tools, weapons and armor have a 40% chance to take no wear when used. | ArdanBorn |
 
 ## Sindar (Wood Elf)
 
-Grey and green Elves of the forest realms. Light of foot, silent in the wood, and deadly with a bow.
+Grey and green Elves of the forest realms. Light of foot, silent in the wood, deadly with a bow, and sustained by the waybread of their kin.
 
 **Impact:** Medium · **Icon:** `oak_leaves` · **File:** `sindar.json`
 
 | Power | What it does | From |
 |---|---|---|
-| [Spectral](Powers#spectral) | Your ghost-like nature prevents you being detected by Sculk Sensors when you move or eat. | [Origins-Magic](https://modrinth.com/plugin/origins-magic) |
-| [Masterful Speed](Powers#masterful-speed) | Arrows you shoot are twice as fast than ones shot by a regular human. | [Origins-Fantasy](https://modrinth.com/plugin/origins-fantasy) |
+| [Soft-footed](Powers#soft-footed) | You move so softly that Sculk Sensors never notice you walking or eating. | [Origins-Magic](https://modrinth.com/plugin/origins-magic) |
+| [Masterful Speed](Powers#masterful-speed) | Arrows you shoot fly twice as fast as other archers'. | [Origins-Fantasy](https://modrinth.com/plugin/origins-fantasy) |
 | [Woodland Stride](Powers#woodland-stride) | You move with the speed of the wood. Gain Speed while in forests, taigas, jungles and groves. | ArdanBorn |
-| [Shulker Inventory](Powers#shulker-inventory) | You have access to an additional 9 slots of inventory, which keep the items on death. | [Origins-Reborn](https://modrinth.com/plugin/origins-reborn) |
+| [Lembas](Powers#lembas) | The waybread of the Elves: bread fills you completely and briefly heals you. Once a minute. | ArdanBorn |
 
 ## Teleri (Sea Elf)
 
@@ -62,12 +62,12 @@ Elves of the Havens and the shore, shipwrights who sing to the waves. The sea is
 |---|---|---|
 | [Aqua Affinity](Powers#aqua-affinity) | You may break blocks underwater as others do on land. | [Origins-Reborn](https://modrinth.com/plugin/origins-reborn) |
 | [Fins](Powers#fins) | Your underwater speed is increased. | [Origins-Reborn](https://modrinth.com/plugin/origins-reborn) |
-| [Wet Eyes](Powers#wet-eyes) | Your vision underwater is perfect. | [Origins-Reborn](https://modrinth.com/plugin/origins-reborn) |
+| [Clear Sight](Powers#clear-sight) | Your vision underwater is perfect. | [Origins-Reborn](https://modrinth.com/plugin/origins-reborn) |
 | [Breath of the Sea](Powers#breath-of-the-sea) | The Teleri are born of the shore. Your breath lasts about three times as long underwater. | ArdanBorn |
 
 ## Peredhil (Half-elf)
 
-Of Elven and Mortal blood, like Elrond and Elros. Swift of step, free of sickness, and never without hope.
+Of Elven and Mortal blood, like Elrond and Elros. Swift of step and swifter in the saddle, free of sickness, and healed beneath their father's star.
 
 **Impact:** Low · **Icon:** `nether_star` · **File:** `peredhil.json`
 
@@ -75,8 +75,8 @@ Of Elven and Mortal blood, like Elrond and Elros. Swift of step, free of sicknes
 |---|---|---|
 | [Tailwind](Powers#tailwind) | You are a little bit quicker on foot than others. | [Origins-Reborn](https://modrinth.com/plugin/origins-reborn) |
 | [Undying Body](Powers#undying-body) | The Eldar do not sicken as Men do. You are immune to Poison and Hunger effects. | ArdanBorn |
-| [Hope Unquenched](Powers#hope-unquenched) | When a blow would leave you below 30% health, you gain Resistance and Regeneration for 8 seconds. Once every 90 seconds. | ArdanBorn |
-| [Elegy](Powers#elegy) | You become stronger when at less than 3 hearts. | [Origins-Fantasy](https://modrinth.com/plugin/origins-fantasy) |
+| [Star of Eärendil](Powers#star-of-eärendil) | Your father sails the night sky as the evening star. Beneath it you slowly heal and see clearly. | ArdanBorn |
+| [Swift Messenger](Powers#swift-messenger) | Like Glorfindel riding for the Ford: horses, donkeys and mules you ride run faster and take no fall damage. | ArdanBorn |
 
 ## Naugrim (Dwarf)
 
@@ -93,16 +93,16 @@ Stubborn children of Aulë, made to endure. Hard as the stone they delve, at hom
 
 ## Hobbit (Halfling)
 
-Small, quiet folk who love good food and green country. Lucky, light-footed, and underestimated at everyone's peril.
+Small, quiet folk who love good food and green country. Lucky, light-footed, never short of pockets for their mathoms, and underestimated at everyone's peril.
 
 **Impact:** Low · **Icon:** `bread` · **File:** `hobbit.json`
 
 | Power | What it does | From |
 |---|---|---|
-| [Spectral](Powers#spectral) | Your ghost-like nature prevents you being detected by Sculk Sensors when you move or eat. | [Origins-Magic](https://modrinth.com/plugin/origins-magic) |
+| [Soft-footed](Powers#soft-footed) | You move so softly that Sculk Sensors never notice you walking or eating. | [Origins-Magic](https://modrinth.com/plugin/origins-magic) |
 | [Second Breakfast](Powers#second-breakfast) | Hobbits know how to enjoy a meal. Eating food restores 1 extra hunger point and a little extra saturation. | ArdanBorn |
 | [Fortunate Folk](Powers#fortunate-folk) | Luck follows Hobbits about. You have a permanent Luck effect, improving fishing and loot. | ArdanBorn |
-| [Creeper Ally](Powers#creeper-ally) | Creepers don't attack you! | [Origins-Monsters](https://modrinth.com/plugin/origins-monsters) |
+| [Hoarder](Powers#hoarder) | You have access to an additional 9 slots of inventory, which keep the items on death. | [Origins-Reborn](https://modrinth.com/plugin/origins-reborn) |
 
 ## Uruk-hai (Orc)
 
@@ -125,8 +125,8 @@ Of the great eagles of Thorondor, lords of the sky. You can take wing, carry a r
 
 | Power | What it does | From |
 |---|---|---|
-| [Winged](Powers#winged) | You have Elytra wings without needing to equip any. | [Origins-Reborn](https://modrinth.com/plugin/origins-reborn) |
-| [Rideable Creature](Powers#rideable-creature) | Other players can ride you! | [Origins-Mobs](https://modrinth.com/plugin/origins-mobs) |
+| [Winged](Powers#winged) | You have wings of your own and can glide without equipping an Elytra. | [Origins-Reborn](https://modrinth.com/plugin/origins-reborn) |
+| [Bearer](Powers#bearer) | Other players can ride on your back. | [Origins-Mobs](https://modrinth.com/plugin/origins-mobs) |
 | [Aerial Combatant](Powers#aerial-combatant) | You deal substantially more damage while in Elytra flight. | [Origins-Reborn](https://modrinth.com/plugin/origins-reborn) |
 | [Acrobatics](Powers#acrobatics) | You never take fall damage, no matter from which height you fall. | [Origins-Reborn](https://modrinth.com/plugin/origins-reborn) |
 
@@ -139,6 +139,6 @@ Descended from Beorn, who walks as man by day and as a great bear by night. Stro
 | Power | What it does | From |
 |---|---|---|
 | [Moonbound](Powers#moonbound) | By night the skin-changer's strength rises: Strength I. Under a gibbous moon you also gain Speed, and under a full moon you gain Strength II, Speed and Resistance. | ArdanBorn |
-| [Dark Magic](Powers#dark-magic) | Whenever you kill something, you absorb some of its health for up to 30 extra hearts. | [Origins-Magic](https://modrinth.com/plugin/origins-magic) |
-| [Double Health](Powers#double-health) | As you're larger than humans, you have more health as your body protects you from damage. | [Origins-Fantasy](https://modrinth.com/plugin/origins-fantasy) |
-| [Queen Bee](Powers#queen-bee) | When you collect honey, the bees won't try to attack you. | [Origins-Mobs](https://modrinth.com/plugin/origins-mobs) |
+| [Spoils of Victory](Powers#spoils-of-victory) | Whenever you kill something, you take in some of its vitality as extra health, up to 30 extra hearts. | [Origins-Magic](https://modrinth.com/plugin/origins-magic) |
+| [Mighty Frame](Powers#mighty-frame) | Your great frame gives you twice the health of others. | [Origins-Fantasy](https://modrinth.com/plugin/origins-fantasy) |
+| [Bee-friend](Powers#bee-friend) | Bees won't turn on you when you collect honey. | [Origins-Mobs](https://modrinth.com/plugin/origins-mobs) |

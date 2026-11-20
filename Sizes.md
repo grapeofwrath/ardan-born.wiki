@@ -21,4 +21,4 @@ You are only one block tall, half the height of a regular player. Slip through l
 
 | Power | What it does | From |
 |---|---|---|
-| [Small Body](Powers#small-body) | You're only one block tall, half as tall as a regular human. | [Origins-Fantasy](https://modrinth.com/plugin/origins-fantasy) |
+| [Small Body](Powers#small-body) | You're only one block tall, half the height of most folk. | [Origins-Fantasy](https://modrinth.com/plugin/origins-fantasy) |

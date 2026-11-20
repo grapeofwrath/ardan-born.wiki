@@ -32,7 +32,7 @@ A Dunadan-style wanderer of the wild lands. Your arrows fly true and reveal your
 
 | Power | What it does | From |
 |---|---|---|
-| [Infinite Arrows](Powers#infinite-arrows) | Arrows you shoot are not used up. | [Origins-Monsters](https://modrinth.com/plugin/origins-monsters) |
+| [Endless Quiver](Powers#endless-quiver) | Arrows you shoot are never used up. | [Origins-Monsters](https://modrinth.com/plugin/origins-monsters) |
 | [Keen Tracker](Powers#keen-tracker) | Creatures struck by your arrows are revealed with Glowing for 5 seconds. | ArdanBorn |
 | [Wayfarer](Powers#wayfarer) | Long roads are your home. A quarter of the time, you lose no hunger when you would have. | ArdanBorn |
 
@@ -67,7 +67,7 @@ A shieldbearer sworn to protect. Hold a shield and you, and the friends beside y
 | Power | What it does | From |
 |---|---|---|
 | [Shield Wall](Powers#shield-wall) | While you hold a shield you take 15% less damage, and allies within 5 blocks take 10% less. | ArdanBorn |
-| [Thick Skin](Powers#thick-skin) | You've got naturally thicker skin than regular humans, so arrows do a lot less damage. | [Origins-Fantasy](https://modrinth.com/plugin/origins-fantasy) |
+| [Thick Skin](Powers#thick-skin) | Your hide is tough enough that arrows do much less damage to you. | [Origins-Fantasy](https://modrinth.com/plugin/origins-fantasy) |
 
 ## Healer
 
