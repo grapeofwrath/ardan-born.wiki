@@ -33,7 +33,7 @@ The armor becomes an Arkenstone piece. Each piece therefore comes in two tiers, 
 | Piece | Effect |
 |---|---|
 | Helmet | **Ore-sense:** sneak and right-click while holding any pickaxe. Ores within 8 blocks (12 on netherite) glow through the stone for 10 seconds, for you alone. Once a minute. **Naugrim:** 4 blocks further. |
-| Boots | **Snowtread:** walk on powder snow without sinking (sneak to sink in), and immune to freezing |
+| Boots | **Snowtread:** walk on powder snow without sinking (sneak to sink in), and immune to freezing. **Naugrim, Mountain Stride:** step up full blocks without jumping; on netherite, also move 10% faster on natural stone and deepslate. |
 | Chestplate | Not designed yet |
 | Leggings | Not designed yet |
 | Full set | Not designed yet |
