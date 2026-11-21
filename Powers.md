@@ -446,25 +446,40 @@ You're only one block tall, half the height of most folk.
 
 ### Smith's Mark
 
-Your work is made to last: tools, weapons and armor you craft start with Unbreaking I. Tools and weapons forged under the open sky of a full moon also gain a random enchantment.
+Your work is made to last: tools, weapons and armor you craft start with Unbreaking I. Once each full moon, a tool or weapon forged under its open sky also gains an enchantment beyond its usual maximum, up to level X.
 
 - **Always:** tools, weapons, armor and anything else that can take Unbreaking (shields, bows, fishing rods, shears, flint and steel…) come out of your crafting grid with **Unbreaking I**.
-- **Under a full moon:** a tool or weapon crafted at night during a full moon, in the Overworld, while you stand under open sky (nothing at all overhead), also gets **one random enchantment** that suits it.
+- **Under a full moon:** a tool or weapon crafted at night during a full moon, in the Overworld, while you stand under open sky (nothing at all overhead), is also **enchanted beyond the usual maximum**, once per full moon.
   - Tools and weapons are pickaxes, axes, shovels, hoes, swords, spears, maces, bows, crossbows, tridents and fishing rods. Armor only gets the Unbreaking.
-  - Lower levels are likelier: for an enchantment with a max of V, level I is five times as likely as level V.
+  - Every moonlit enchantment starts one level above its vanilla maximum and goes up to **X**: Sharpness VI–X, Fortune IV–X, Knockback III–X. Lower levels are likelier; for Fortune, IV is 7 times as likely as X.
+  - Quick Charge and Lure stop at V, because higher levels break crossbows and fishing.
+  - Unbreaking can be drawn too, raising the baseline Unbreaking I to IV–X.
   - The roll shows in the result slot before you take the item, and taking the ingredients out and putting them back gives the same roll. Each item you take rolls a new one.
+  - **Once per full moon.** Your action bar tells you when the moon has blessed your work. It's tracked on your character, so logging out or a restart doesn't reset it, and it comes back at the next full moon. After that, crafting gives only Unbreaking I until then.
+  - Moonlit items must be taken one click at a time; shift-click is refused for them so it can't forge several at once (the preview would show the blessing on each).
   - Check the moon in the sky, or with `/time query day` (full moon when the day divided by 8 leaves 0).
-- Shows in the result slot and works with shift-click crafting. Crafter blocks don't apply it, since no player is crafting.
-- Items that already have Unbreaking aren't given another.
+- Unbreaking I shows in the result slot and works with shift-click crafting. Crafter blocks don't apply it, since no player is crafting.
+
+**How many enchantments**
+
+| Enchantments | Chance |
+|---|---|
+| 1 | 89% |
+| 2 | 10% |
+| 3 | 1% |
+
+Each extra one is drawn from what's left, skipping any that clash with what the item already has (Sharpness, Smite and Bane of Arthropods exclude each other, as do Riptide and Loyalty, and Density and Breach).
+
+**Which enchantment**
 
 | Rarity | Weight | Enchantments |
 |---|---|---|
 | Common | 10 | Efficiency, Sharpness, Power, Quick Charge, Impaling, Density, Lunge, Lure |
-| Uncommon | 5 | Smite, Bane of Arthropods, Knockback, Punch, Piercing, Loyalty, Breach, Luck of the Sea |
-| Rare | 2 | Fortune, Looting, Silk Touch, Fire Aspect, Sweeping Edge, Flame, Multishot, Channeling, Riptide, Wind Burst |
-| Very rare | 1 | Mending, Infinity |
+| Uncommon | 5 | Unbreaking, Smite, Bane of Arthropods, Knockback, Punch, Piercing, Loyalty, Breach, Luck of the Sea |
+| Rare | 2 | Fire Aspect, Sweeping Edge, Riptide, Wind Burst |
+| Very rare | 1 | Fortune, Looting |
 
-Only enchantments that fit the item are in the draw, so the odds depend on the item. For a diamond pickaxe the choices are Efficiency (10), Fortune (2), Silk Touch (2) and Mending (1): 67% Efficiency, 13% Fortune, 13% Silk Touch, 7% Mending.
+Only enchantments with levels are in the draw, so there's no Silk Touch, Mending, Infinity, Flame, Multishot or Channeling. Only those that fit the item count, so the odds depend on the item. For a diamond pickaxe the choices are Efficiency (10), Unbreaking (5) and Fortune (1): 63% Efficiency, 31% Unbreaking, 6% Fortune.
 
 `ardanborn:smiths_mark` · from ArdanBorn · used by [Smith](Classes#smith)
 
