@@ -122,4 +122,4 @@ A smith in the tradition of Aule and Feanor. Your own work mends itself, and eve
 | Power | What it does | From |
 |---|---|---|
 | [Mending Craft](Powers#mending-craft) | Your own good work endures. Your held item and worn armor slowly repair themselves (1 durability every 10 seconds). | ArdanBorn |
-| [Smith's Mark](Powers#smiths-mark) | Your work is made to last: tools, weapons and armor you craft start with Unbreaking I. Once each full moon, a tool or weapon forged under its open sky also gains an enchantment beyond its usual maximum, by up to 5 levels. | ArdanBorn |
+| [Smith's Mark](Powers#smiths-mark) | Your work is made to last: tools, weapons and armor you craft start with Unbreaking I. Twice each full moon, a tool or weapon forged under its open sky also gains an enchantment beyond its usual maximum, by up to 5 levels. | ArdanBorn |
