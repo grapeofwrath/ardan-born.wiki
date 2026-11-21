@@ -8,9 +8,9 @@ Shaped recipe in a crafting table. It also shows in the recipe book.
 
 | | | |
 |:-:|:-:|:-:|
-| Feather | Phantom Membrane | Feather |
+| Feather | Breeze Rod | Feather |
 | Gold Ingot | Diamond | Gold Ingot |
-| Feather | Phantom Membrane | Feather |
+| Feather | Breeze Rod | Feather |
 
 The Feather of Thorondor looks like a feather. It can't be used in any other recipe.
 

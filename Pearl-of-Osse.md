@@ -8,9 +8,9 @@ Shaped recipe in a crafting table. It also shows in the recipe book.
 
 | | | |
 |:-:|:-:|:-:|
-| Nautilus Shell | Prismarine Shard | Nautilus Shell |
-| Prismarine Shard | Diamond | Prismarine Shard |
-| Nautilus Shell | Prismarine Shard | Nautilus Shell |
+| Prismarine Shard | Nautilus Shell | Prismarine Shard |
+| Gold Ingot | Diamond | Gold Ingot |
+| Prismarine Shard | Nautilus Shell | Prismarine Shard |
 
 The Pearl of Ossë looks like a Heart of the Sea. It can't be used in any other recipe.
 

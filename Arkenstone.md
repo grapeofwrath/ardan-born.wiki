@@ -8,9 +8,9 @@ Shaped recipe in a crafting table. It also shows in the recipe book.
 
 | | | |
 |:-:|:-:|:-:|
-| Amethyst Shard | Echo Shard | Amethyst Shard |
+| Amethyst Shard | Emerald | Amethyst Shard |
 | Gold Ingot | Diamond | Gold Ingot |
-| Amethyst Shard | Echo Shard | Amethyst Shard |
+| Amethyst Shard | Emerald | Amethyst Shard |
 
 The Arkenstone looks like glowing raw gold. It can't be used in any other recipe.
 

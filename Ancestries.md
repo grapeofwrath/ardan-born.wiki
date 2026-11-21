@@ -3,14 +3,14 @@ Your **ancestry** is the people you were born to. It is chosen first, in the `or
 | | Impact | Powers |
 |---|---|---|
 | [Edain (Man)](#edain-man) | Low | 4 |
-| [Noldor (High Elf)](#noldor-high-elf) | Low | 4 |
-| [Sindar (Wood Elf)](#sindar-wood-elf) | Medium | 4 |
-| [Teleri (Sea Elf)](#teleri-sea-elf) | Medium | 4 |
-| [Peredhil (Half-elf)](#peredhil-half-elf) | Low | 4 |
+| [Noldor (High Elf)](#noldor-high-elf) | Low | 5 |
+| [Sindar (Wood Elf)](#sindar-wood-elf) | Medium | 5 |
+| [Teleri (Sea Elf)](#teleri-sea-elf) | Medium | 5 |
+| [Peredhil (Half-elf)](#peredhil-half-elf) | Low | 5 |
 | [Naugrim (Dwarf)](#naugrim-dwarf) | Medium | 4 |
-| [Hobbit (Halfling)](#hobbit-halfling) | Low | 4 |
+| [Hobbit (Halfling)](#hobbit-halfling) | Low | 5 |
 | [Uruk-hai (Orc)](#uruk-hai-orc) | Medium | 4 |
-| [Great Eagle](#great-eagle) | High | 4 |
+| [Great Eagle](#great-eagle) | High | 5 |
 | [Beorning (Skin-changer)](#beorning-skin-changer) | High | 4 |
 
 ## Edain (Man)
@@ -28,7 +28,7 @@ Mortal Men, whose short lives are filled with courage and change. Quick to learn
 
 ## Noldor (High Elf)
 
-The Deep Elves who beheld the Light of the Two Trees. Keen of sight, untouched by sickness, masters of lore, and makers of things that endure.
+The Deep Elves who beheld the Light of the Two Trees. Keen of sight, untouched by sickness, masters of lore, makers of things that endure, and bane of the Dark Lord's servants.
 
 **Impact:** Low · **Icon:** `amethyst_shard` · **File:** `noldor.json`
 
@@ -38,19 +38,21 @@ The Deep Elves who beheld the Light of the Two Trees. Keen of sight, untouched b
 | [Undying Body](Powers#undying-body) | The Eldar do not sicken as Men do. You are immune to Poison and Hunger effects. | ArdanBorn |
 | [Deep Lore](Powers#deep-lore) | The Noldor are masters of craft and lore. Enchanting costs you one fewer experience level. | ArdanBorn |
 | [Elven-wrought](Powers#elven-wrought) | Elven craft endures. Your tools, weapons and armor have a 40% chance to take no wear when used. | ArdanBorn |
+| [Wrath of the Noldor](Powers#wrath-of-the-noldor) | The Noldor have warred on Morgoth since the First Age. Your melee hits deal 25% more damage to the undead and the creatures of the Nether. | ArdanBorn |
 
 ## Sindar (Wood Elf)
 
-Grey and green Elves of the forest realms. Light of foot, silent in the wood, deadly with a bow, and sustained by the waybread of their kin.
+Grey and green Elves of the forest realms. Light of foot, silent in the wood and swift along the treetops, deadly with a bow, and sustained by the waybread of their kin.
 
 **Impact:** Medium · **Icon:** `oak_leaves` · **File:** `sindar.json`
 
 | Power | What it does | From |
 |---|---|---|
 | [Soft-footed](Powers#soft-footed) | You move so softly that Sculk Sensors never notice you walking or eating. | [Origins-Magic](https://modrinth.com/plugin/origins-magic) |
-| [Masterful Speed](Powers#masterful-speed) | Arrows you shoot fly twice as fast as other archers'. | [Origins-Fantasy](https://modrinth.com/plugin/origins-fantasy) |
+| [Bane of Mirkwood](Powers#bane-of-mirkwood) | Elven archers of the forest realms. Your arrows deal 20% more damage while you're in a forest, taiga, jungle or grove, and 50% more to spiders and cave spiders. | ArdanBorn |
 | [Woodland Stride](Powers#woodland-stride) | You move with the speed of the wood. Gain Speed while in forests, taigas, jungles and groves. | ArdanBorn |
 | [Lembas](Powers#lembas) | The waybread of the Elves: bread fills you completely and briefly heals you. Once a minute. | ArdanBorn |
+| [Leaf-walker](Powers#leaf-walker) | The Silvan Elves run along the treetops. You take no fall damage landing on leaves, and on leaves you gain Speed and Jump Boost. | ArdanBorn |
 
 ## Teleri (Sea Elf)
 
@@ -63,11 +65,12 @@ Elves of the Havens and the shore, shipwrights who sing to the waves. The sea is
 | [Aqua Affinity](Powers#aqua-affinity) | You may break blocks underwater as others do on land. | [Origins-Reborn](https://modrinth.com/plugin/origins-reborn) |
 | [Pearls of Alqualondë](Powers#pearls-of-alqualondë) | The sea gives up its treasures to the Teleri. While you hold a fishing rod you have Luck, and each catch has a 25% chance to bring up a second. | ArdanBorn |
 | [Tide's Fury](Powers#tides-fury) | The strength of the sea is in you. While you stand in water or rain, your melee and trident hits deal 25% more damage. | ArdanBorn |
-| [Breath of the Sea](Powers#breath-of-the-sea) | The Teleri are born of the shore. Your breath lasts about three times as long underwater. | ArdanBorn |
+| [Breath of the Sea](Powers#breath-of-the-sea) | The Teleri are born of the shore. You can breathe underwater indefinitely. | ArdanBorn |
+| [Sea's Vigor](Powers#seas-vigor) | The sea strengthens its children. While you stand in water or rain you have 2 extra hearts. | ArdanBorn |
 
 ## Peredhil (Half-elf)
 
-Of Elven and Mortal blood, like Elrond and Elros. Swift of step and swifter in the saddle, free of sickness, and healed beneath their father's star.
+Of Elven and Mortal blood, like Elrond and Elros. Swift of step and swifter in the saddle, free of sickness, gifted healers, and healed beneath their father's star.
 
 **Impact:** Low · **Icon:** `nether_star` · **File:** `peredhil.json`
 
@@ -77,6 +80,7 @@ Of Elven and Mortal blood, like Elrond and Elros. Swift of step and swifter in t
 | [Undying Body](Powers#undying-body) | The Eldar do not sicken as Men do. You are immune to Poison and Hunger effects. | ArdanBorn |
 | [Star of Eärendil](Powers#star-of-eärendil) | Your father sails the night sky as the evening star. Beneath it you slowly heal and see clearly. | ArdanBorn |
 | [Swift Messenger](Powers#swift-messenger) | Like Glorfindel riding for the Ford: horses, donkeys and mules you ride run faster and take no fall damage. | ArdanBorn |
+| [Healer of Imladris](Powers#healer-of-imladris) | Like Elrond, you have the healer's gift. Healing potions, Regeneration and golden apples heal you 50% more. | ArdanBorn |
 
 ## Naugrim (Dwarf)
 
@@ -93,7 +97,7 @@ Stubborn children of Aulë, made to endure. Deadly with the axe, at home in the 
 
 ## Hobbit (Halfling)
 
-Small, quiet folk who love good food and green country. Lucky, light-footed, never short of pockets for their mathoms, and underestimated at everyone's peril.
+Small, quiet folk who love good food and green country. Lucky, light-footed, never short of pockets for their mathoms, tougher than they look, and underestimated at everyone's peril.
 
 **Impact:** Low · **Icon:** `bread` · **File:** `hobbit.json`
 
@@ -102,6 +106,7 @@ Small, quiet folk who love good food and green country. Lucky, light-footed, nev
 | [Soft-footed](Powers#soft-footed) | You move so softly that Sculk Sensors never notice you walking or eating. | [Origins-Magic](https://modrinth.com/plugin/origins-magic) |
 | [Second Breakfast](Powers#second-breakfast) | Hobbits know how to enjoy a meal. Eating food restores 1 extra hunger point and a little extra saturation. | ArdanBorn |
 | [Fortunate Folk](Powers#fortunate-folk) | Luck follows Hobbits about. You have a permanent Luck effect, improving fishing and loot. | ArdanBorn |
+| [Tough as Old Tree-roots](Powers#tough-as-old-tree-roots) | Hobbits are hard to break, as Frodo bore the Ring. You take 30% less damage from Wither, Slowness lasts half as long on you, and Darkness cannot touch you. | ArdanBorn |
 | [Hoarder](Powers#hoarder) | You have access to an additional 9 slots of inventory, which keep the items on death. | [Origins-Reborn](https://modrinth.com/plugin/origins-reborn) |
 
 ## Uruk-hai (Orc)
@@ -119,13 +124,14 @@ Great, sun-hardened Orcs bred for war. No weakness to daylight, a stomach of iro
 
 ## Great Eagle
 
-Of the great eagles of Thorondor, lords of the sky. You can take wing, carry a rider upon your back, strike hard from the air, and never fear a fall.
+Of the great eagles of Thorondor, lords of the sky. You can take wing, ride the winds skyward, carry a rider upon your back, strike hard from the air, and never fear a fall.
 
 **Impact:** High · **Icon:** `feather` · **File:** `eagle.json`
 
 | Power | What it does | From |
 |---|---|---|
 | [Winged](Powers#winged) | You have wings of your own and can glide without equipping an Elytra. | [Origins-Reborn](https://modrinth.com/plugin/origins-reborn) |
+| [Gift of the Winds](Powers#gift-of-the-winds) | Every 30 seconds, you are able to launch about 20 blocks up into the air. | [Origins-Reborn](https://modrinth.com/plugin/origins-reborn) |
 | [Bearer](Powers#bearer) | Other players can ride on your back. | [Origins-Mobs](https://modrinth.com/plugin/origins-mobs) |
 | [Aerial Combatant](Powers#aerial-combatant) | You deal substantially more damage while in Elytra flight. | [Origins-Reborn](https://modrinth.com/plugin/origins-reborn) |
 | [Acrobatics](Powers#acrobatics) | You never take fall damage, no matter from which height you fall. | [Origins-Reborn](https://modrinth.com/plugin/origins-reborn) |
