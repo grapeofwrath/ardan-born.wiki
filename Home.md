@@ -4,7 +4,7 @@
   1. [[Ancestries]]: the people you were born to (Edain, Noldor, Naugrim, Hobbit, …)
   2. [[Classes]]: your calling (Warrior, Ranger, Burglar, Loremaster, …)
   3. [[Sizes]]: Normal or Small
-- **Custom armor sets** made at a smithing table. The first is the [[Arkenstone Armor|Arkenstone-Armor]].
+- **Race items** made at a smithing table from each race's template: the [[Arkenstone]], the [[Pearl of Ossë|Pearl-of-Osse]] and the [[Feather of Thorondor|Feather-of-Thorondor]].
 
 ## Pages
 
@@ -14,6 +14,8 @@
 | [[Classes]] | The 10 classes and their powers |
 | [[Sizes]] | The 2 sizes |
 | [[Powers]] | Every power A–Z, and which origins have it |
-| [Arkenstone Armor](Arkenstone-Armor) | Crafting the Arkenstone and the armor set |
+| [Arkenstone](Arkenstone) | Dwarven armor and the Arkenstone Pickaxe |
+| [Pearl of Ossë](Pearl-of-Osse) | The Spear of the Havens and Alqualondë armor |
+| [Feather of Thorondor](Feather-of-Thorondor) | Thorondor armor and Aeglos |
 | [[Commands]] | Player and admin commands |
 | [[Installation]] | Setting up the plugin and its optional addons (server owners) |

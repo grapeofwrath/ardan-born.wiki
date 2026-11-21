@@ -9,10 +9,11 @@ ArdanBorn's items are vanilla items with extra data, so vanilla `/give` can't cr
 
 | Item id | Item |
 |---|---|
-| `arkenstone` | The Arkenstone, used to make the armor set |
-| `arkenstone_<material>`, e.g. `arkenstone_diamond_boots`, `arkenstone_netherite_helmet` | A finished Arkenstone armor piece |
-| `pearl_of_osse` | The Pearl of Ossë, used to make the Spear of the Havens |
-| `spear_of_the_havens` | A finished Spear of the Havens |
+| `arkenstone`, `pearl_of_osse`, `feather_of_thorondor` | A race template: the [Arkenstone](Arkenstone), the [Pearl of Ossë](Pearl-of-Osse) or the [Feather of Thorondor](Feather-of-Thorondor) |
+| `<set>_<material>`, e.g. `arkenstone_diamond_boots`, `alqualonde_netherite_helmet`, `thorondor_diamond_helmet` | A finished armor piece. Sets: `arkenstone`, `alqualonde`, `thorondor` |
+| `spear_of_the_havens` | A Spear of the Havens |
+| `aeglos_diamond`, `aeglos_netherite` | Aeglos |
+| `arkenstone_pickaxe_diamond`, `arkenstone_pickaxe_netherite` | An Arkenstone Pickaxe |
 
 - `amount` is 1–64 and defaults to 1. Armor pieces don't stack, so you get that many separate pieces.
 - Anything that doesn't fit in the player's inventory drops at their feet.

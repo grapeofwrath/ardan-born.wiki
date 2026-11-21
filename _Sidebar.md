@@ -7,8 +7,9 @@
 - [[Powers]]
 
 **Items**
-- [[Arkenstone Armor|Arkenstone-Armor]]
-- [[Spear of the Havens|Spear-of-the-Havens]]
+- [[Arkenstone]]
+- [[Pearl of Ossë|Pearl-of-Osse]]
+- [[Feather of Thorondor|Feather-of-Thorondor]]
 
 **Reference**
 - [[Commands]]
