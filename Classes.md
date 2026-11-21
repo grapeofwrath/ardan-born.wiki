@@ -71,14 +71,14 @@ A shieldbearer sworn to protect. Hold a shield and you, and the friends beside y
 
 ## Healer
 
-The hands of the king are the hands of a healer. Cure the poisoned and wounded with a touch, and thrive among flowers.
+The hands of the king are the hands of a healer. Cure the poisoned and wounded with a touch, and mend all who stand near you.
 
 **Impact:** Low · **Icon:** `glistering_melon_slice` · **File:** `cleric.json`
 
 | Power | What it does | From |
 |---|---|---|
 | [Hands of the Healer](Powers#hands-of-the-healer) | Sneak and right-click an ally with an empty hand to grant Regeneration II and cure Poison and Wither (15s cooldown). Do the same in the air to heal yourself (45s). | ArdanBorn |
-| [Flower Power](Powers#flower-power) | When near multiple flowers, you gain regeneration. | [Origins-Mobs](https://modrinth.com/plugin/origins-mobs) |
+| [Healing Presence](Powers#healing-presence) | Your presence mends those around you. Every 10 seconds, you and every player within 6 blocks heal 1 heart. | ArdanBorn |
 
 ## Loremaster
 
@@ -93,33 +93,33 @@ A student of the deep lore, bearing a staff of light. Hold the shadow at bay and
 
 ## Beastfriend
 
-Like Beren and Luthien, a friend to wild things. Beasts do not trouble you and the wolves you tame grow strong.
+Like Beren and Luthien, a friend to wild things. Beasts do not trouble you, and Huan the hound of Valinor answers your call.
 
 **Impact:** Low · **Icon:** `bone` · **File:** `druid.json`
 
 | Power | What it does | From |
 |---|---|---|
 | [Friend of Beasts](Powers#friend-of-beasts) | Wolves, bees, bears, llamas and other wild beasts will not pick you as a target unless you strike first. | ArdanBorn |
-| [Alpha Wolf](Powers#alpha-wolf) | Wolves you tame are stronger! | [Origins-Mobs](https://modrinth.com/plugin/origins-mobs) |
+| [Call of Huan](Powers#call-of-huan) | Right-click with a bone to call Huan, the great hound of Valinor, to your side for 60 seconds. 3 minute cooldown. | ArdanBorn |
 
 ## Herbalist
 
-A gatherer of herbs and brewer of draughts. Your potions are stronger and last longer.
+A gatherer of herbs and brewer of draughts. Your potions are stronger, and green things grow quickly in your care.
 
 **Impact:** Low · **Icon:** `brewing_stand` · **File:** `alchemist.json`
 
 | Power | What it does | From |
 |---|---|---|
 | [Potion Master](Powers#potion-master) | Potions you drink and throw are much stronger. | [Origins-Magic](https://modrinth.com/plugin/origins-magic) |
-| [Better Potions](Powers#better-potions) | You consume potions better than most, Potions will last longer when you drink them. | [Origins-Mobs](https://modrinth.com/plugin/origins-mobs) |
+| [Green Thumb](Powers#green-thumb) | Living things flourish around you. Crops, berries and saplings within 5 blocks grow much faster. | ArdanBorn |
 
 ## Smith
 
-A smith in the tradition of Aule and Feanor. Your own work mends itself, and the forge's heat barely harms you.
+A smith in the tradition of Aule and Feanor. Your own work mends itself, and everything you forge is made to last.
 
 **Impact:** Low · **Icon:** `anvil` · **File:** `inventor.json`
 
 | Power | What it does | From |
 |---|---|---|
 | [Mending Craft](Powers#mending-craft) | Your own good work endures. Your held item and worn armor slowly repair themselves (1 durability every 10 seconds). | ArdanBorn |
-| [Forge-hardened](Powers#forge-hardened) | Long years at the forge have toughened you. You take 40% less damage from fire, lava and hot floors. | ArdanBorn |
+| [Smith's Mark](Powers#smiths-mark) | Your work is made to last: tools, weapons and armor you craft start with Unbreaking I. Tools and weapons forged under the open sky of a full moon also gain a random enchantment. | ArdanBorn |

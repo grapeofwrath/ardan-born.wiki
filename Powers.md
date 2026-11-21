@@ -18,14 +18,6 @@ You deal substantially more damage while in Elytra flight.
 
 `origins:aerial_combatant` · from [Origins-Reborn](https://modrinth.com/plugin/origins-reborn) · used by [Great Eagle](Ancestries#great-eagle)
 
-### Alpha Wolf
-
-Wolves you tame are stronger!
-
-- Wolves you tame get more health and bite harder than ordinary wolves.
-
-`moborigins:alpha_wolf` · from [Origins-Mobs](https://modrinth.com/plugin/origins-mobs) · used by [Beastfriend](Classes#beastfriend)
-
 ### Aqua Affinity
 
 You may break blocks underwater as others do on land.
@@ -89,14 +81,6 @@ Bees won't turn on you when you collect honey.
 
 `moborigins:queen_bee` · from [Origins-Mobs](https://modrinth.com/plugin/origins-mobs) · used by [Beorning (Skin-changer)](Ancestries#beorning-skin-changer)
 
-### Better Potions
-
-You consume potions better than most, Potions will last longer when you drink them.
-
-- Potions you drink last twice as long.
-
-`moborigins:better_potions` · from [Origins-Mobs](https://modrinth.com/plugin/origins-mobs) · used by [Herbalist](Classes#herbalist)
-
 ### Breath of the Sea
 
 The Teleri are born of the shore. You can breathe underwater indefinitely.
@@ -104,6 +88,19 @@ The Teleri are born of the shore. You can breathe underwater indefinitely.
 - Your air never goes down, so you can stay underwater as long as you like. The bubble bar never even starts to drop.
 
 `ardanborn:falmari_lungs` · from ArdanBorn · used by [Teleri (Sea Elf)](Ancestries#teleri-sea-elf)
+
+### Call of Huan
+
+Right-click with a bone to call Huan, the great hound of Valinor, to your side for 60 seconds. 3 minute cooldown.
+
+- Right-click with a bone (in the air or at a block) to call **Huan**, the hound of Valinor. The bone isn't used up.
+- Huan is a tamed wolf that follows and fights for you, half again the size of a wolf, with 30 hearts, 4 hearts of bite damage (double a wolf's), 20% more speed and half knockback resistance.
+- He stays 60 seconds, then fades away. 3-minute cooldown from when you call him, shown on your action bar.
+- He leaves early if you log out, die or call him again. He's never saved with the world, so a restart can't leave him behind.
+- He can't be fed, bred or dyed; right-click him with an empty hand to make him sit or stand. He drops nothing if killed.
+- Taming ordinary wolves with bones still works as normal.
+
+`ardanborn:call_of_huan` · from ArdanBorn · used by [Beastfriend](Classes#beastfriend)
 
 ### Careful Miner
 
@@ -168,14 +165,6 @@ Your opening blow after 5 seconds without attacking deals 20% more damage.
 
 `ardanborn:first_strike` · from ArdanBorn · used by [Warrior](Classes#warrior)
 
-### Flower Power
-
-When near multiple flowers, you gain regeneration.
-
-- Regeneration I while at least 3 flowers are within 3 blocks of you.
-
-`moborigins:flower_power` · from [Origins-Mobs](https://modrinth.com/plugin/origins-mobs) · used by [Healer](Classes#healer)
-
 ### Forge-hardened
 
 Long years at the forge have toughened you. You take 40% less damage from fire, lava and hot floors.
@@ -183,7 +172,7 @@ Long years at the forge have toughened you. You take 40% less damage from fire, 
 - ×0.6 damage from fire, burning, lava and magma blocks.
 - Doesn't stop you catching fire; Fire Resistance still works on top.
 
-`ardanborn:forge_hardened` · from ArdanBorn · used by [Naugrim (Dwarf)](Ancestries#naugrim-dwarf), [Smith](Classes#smith)
+`ardanborn:forge_hardened` · from ArdanBorn · used by [Naugrim (Dwarf)](Ancestries#naugrim-dwarf)
 
 ### Fortunate Folk
 
@@ -222,6 +211,17 @@ Every 30 seconds, you are able to launch about 20 blocks up into the air.
 
 `origins:launch_into_air` · from [Origins-Reborn](https://modrinth.com/plugin/origins-reborn) · used by [Great Eagle](Ancestries#great-eagle)
 
+### Green Thumb
+
+Living things flourish around you. Crops, berries and saplings within 5 blocks grow much faster.
+
+- Every second, each crop within 5 blocks of you (2 blocks up or down) has a 5% chance to grow a stage: wheat, carrots, potatoes, beetroots, nether wart, sweet berries, cocoa, torchflowers, and melon and pumpkin stems. Wheat goes from seed to ripe in about 2–3 minutes.
+- Each sapling or mangrove propagule in range has a 1% chance per second to grow as if bone-mealed.
+- Pitcher plants aren't affected.
+- Crops only grow while you're nearby; they still need light and farmland as usual to grow on their own.
+
+`ardanborn:green_thumb` · from ArdanBorn · used by [Herbalist](Classes#herbalist)
+
 ### Hands of the Healer
 
 Sneak and right-click an ally with an empty hand to grant Regeneration II and cure Poison and Wither (15s cooldown). Do the same in the air to heal yourself (45s).
@@ -236,7 +236,7 @@ Sneak and right-click an ally with an empty hand to grant Regeneration II and cu
 
 Like Elrond, you have the healer's gift. Healing potions, Regeneration and golden apples heal you 50% more.
 
-- ×1.5 healing from Instant Health and from Regeneration, whatever the source: potions, golden apples, beacons, [Star of Eärendil](#star-of-eärendil), or a Healer's [Hands of the Healer](#hands-of-the-healer).
+- ×1.5 healing from Instant Health and from Regeneration, whatever the source: potions, golden apples, beacons, [Star of Eärendil](#star-of-eärendil), or a Healer's [Hands of the Healer](#hands-of-the-healer) and [Healing Presence](#healing-presence).
 - Natural regeneration from a full hunger bar isn't boosted.
 
 `ardanborn:healer_of_imladris` · from ArdanBorn · used by [Peredhil (Half-elf)](Ancestries#peredhil-half-elf)
@@ -248,6 +248,17 @@ When standing still you focus your energy to regenerate health.
 - Stand still for a moment to gain Regeneration I. Moving even slightly ends it.
 
 `magicorigins:regeneration_when_still` · from [Origins-Magic](https://modrinth.com/plugin/origins-magic) · used by [Loremaster](Classes#loremaster)
+
+### Healing Presence
+
+Your presence mends those around you. Every 10 seconds, you and every player within 6 blocks heal 1 heart.
+
+- Every 10 seconds, you and every player within 6 blocks heal 1 heart, with a few heart particles.
+- Players already at full health are skipped, so the pulse is never wasted on them.
+- Counts as magic healing, so a Peredhil's [Healer of Imladris](#healer-of-imladris) makes it heal 1.5 hearts for them.
+- Several Healers stack: each one pulses on their own timer.
+
+`ardanborn:healing_presence` · from ArdanBorn · used by [Healer](Classes#healer)
 
 ### Hoarder
 
@@ -432,6 +443,30 @@ You're only one block tall, half the height of most folk.
 - You fit through 1-block gaps.
 
 `fantasyorigins:small_body` · from [Origins-Fantasy](https://modrinth.com/plugin/origins-fantasy) · used by [Small Size](Sizes#small-size)
+
+### Smith's Mark
+
+Your work is made to last: tools, weapons and armor you craft start with Unbreaking I. Tools and weapons forged under the open sky of a full moon also gain a random enchantment.
+
+- **Always:** tools, weapons, armor and anything else that can take Unbreaking (shields, bows, fishing rods, shears, flint and steel…) come out of your crafting grid with **Unbreaking I**.
+- **Under a full moon:** a tool or weapon crafted at night during a full moon, in the Overworld, while you stand under open sky (nothing at all overhead), also gets **one random enchantment** that suits it.
+  - Tools and weapons are pickaxes, axes, shovels, hoes, swords, spears, maces, bows, crossbows, tridents and fishing rods. Armor only gets the Unbreaking.
+  - Lower levels are likelier: for an enchantment with a max of V, level I is five times as likely as level V.
+  - The roll shows in the result slot before you take the item, and taking the ingredients out and putting them back gives the same roll. Each item you take rolls a new one.
+  - Check the moon in the sky, or with `/time query day` (full moon when the day divided by 8 leaves 0).
+- Shows in the result slot and works with shift-click crafting. Crafter blocks don't apply it, since no player is crafting.
+- Items that already have Unbreaking aren't given another.
+
+| Rarity | Weight | Enchantments |
+|---|---|---|
+| Common | 10 | Efficiency, Sharpness, Power, Quick Charge, Impaling, Density, Lunge, Lure |
+| Uncommon | 5 | Smite, Bane of Arthropods, Knockback, Punch, Piercing, Loyalty, Breach, Luck of the Sea |
+| Rare | 2 | Fortune, Looting, Silk Touch, Fire Aspect, Sweeping Edge, Flame, Multishot, Channeling, Riptide, Wind Burst |
+| Very rare | 1 | Mending, Infinity |
+
+Only enchantments that fit the item are in the draw, so the odds depend on the item. For a diamond pickaxe the choices are Efficiency (10), Fortune (2), Silk Touch (2) and Mending (1): 67% Efficiency, 13% Fortune, 13% Silk Touch, 7% Mending.
+
+`ardanborn:smiths_mark` · from ArdanBorn · used by [Smith](Classes#smith)
 
 ### Soft-footed
 
