@@ -79,7 +79,7 @@ The hands of the king are the hands of a healer. Cure the poisoned and wounded w
 
 | Power | What it does | From |
 |---|---|---|
-| [Hands of the Healer](Powers#hands-of-the-healer) | Sneak and right-click an ally with an empty hand to grant Regeneration II and cure Poison, Wither and a Morgul wound (15s cooldown). Do the same in the air to channel healing light: you and players within 8 blocks heal 3 hearts, and the undead nearby are seared (60s). | ArdanBorn |
+| [Hands of the Healer](Powers#hands-of-the-healer) | Sneak and right-click an ally with an empty hand to grant Regeneration II and cure Poison and Wither, and hold back a Morgul wound (15s cooldown; a wound can be held back once every 10 minutes). Do the same in the air to channel healing light: you and players within 8 blocks heal 3 hearts, and the undead nearby are seared (60s). | ArdanBorn |
 | [Healing Presence](Powers#healing-presence) | Your presence mends those around you. Every 10 seconds, you and every player within 6 blocks heal 1 heart. | ArdanBorn |
 
 ## Loremaster

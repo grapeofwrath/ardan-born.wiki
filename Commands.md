@@ -2,6 +2,7 @@
 |---|---|---|
 | `/ardanborn` | Everyone | Shows the plugin version |
 | `/ardanborn give <players> <item> [amount]` | Ops (permission `ardanborn.give`) | Gives ArdanBorn items |
+| `/ardanborn ring release <ring>` | Ops (permission `ardanborn.rings`) | Sends a unique Ring of Power back into the loot pool |
 
 ## `/ardanborn give`
 
@@ -27,3 +28,9 @@ ArdanBorn's items are vanilla items with extra data, so vanilla `/give` can't cr
 - Anything that doesn't fit in the player's inventory drops at their feet.
 
 Example: `/ardanborn give @s arkenstone_netherite_boots`
+
+## `/ardanborn ring release`
+
+`/ardanborn ring release <narya|nenya|vilya|one>` sends a unique [Ring of Power](Rings-of-Power#unique-rings) back into the loot pool, so it can be found in chests again. Any copy still in the world crumbles: right away if it's dropped or carried by an online player, otherwise the first time it's seen.
+
+Use it when a unique ring is stuck somewhere nobody can reach. `/kill` won't do it: a unique ring that's killed or cleared is put straight back where it was.

@@ -37,13 +37,16 @@ Some origins use powers from these Origins-Reborn addons. If an addon is missing
 morgul-wound:
   enabled: true
   chance: 0.10        # per melee hit from an eligible mob
+  servant-chance: 0.50 # per melee hit from a Servant of the Enemy or a Ringwraith
   min-level: 30       # LevelledMobs level needed to wound
   stage-minutes: 3    # online minutes before the wound worsens
 ```
 
-See [Morgul Wound](Morgul-Wound#for-server-owners) for what these do.
+See [Morgul Wound](Morgul-Wound#for-server-owners) for what these do. A setting missing from an older `config.yml` uses its default; you don't need to add it.
 
 `plugins/ArdanBorn/rings.yml` tracks the unique [Rings of Power](Rings-of-Power#unique-rings). Don't edit it while the server is running.
+
+**Item-clearing plugins** (ClearLag and the like) and scheduled `/kill @e[type=item]` commands are fine to keep. A unique ring they remove is put straight back where it was. Whitelisting the rings in those plugins saves the round trip, but isn't needed.
 
 ## Loot refills
 

@@ -1,4 +1,4 @@
-*A cold blade's wound, that works its way toward the heart.* Strong undead can leave a **Morgul wound** that worsens in stages until it is treated. Left alone, it can kill.
+*A cold blade's wound, that works its way toward the heart.* Strong undead can leave a **Morgul wound** that worsens in stages until it is cured. Left alone, it can kill, and dying won't rid you of it.
 
 ## How you're wounded
 
@@ -6,7 +6,7 @@ Each **melee hit** from an eligible mob has a **10% chance** to wound you. You c
 
 - **With [LevelledMobs](https://modrinth.com/plugin/levelledmobs) on the server:** undead of level **30** or higher can wound.
 - **Without it:** wither skeletons can wound.
-- Either way, the Servants of the Enemy and Ringwraiths sent by a betraying [Ring of Power](Rings-of-Power#betrayal) can always wound.
+- Either way, the **Servants of the Enemy** and **Ringwraiths** can always wound, and far more often: **50%** of their melee hits. They come for those who carry the [Rings of Power](Rings-of-Power#those-who-hunt-the-rings).
 
 Undead are zombies and their kin, skeletons and their kin, the Wither, phantoms, zoglins, zombified piglins and undead horses. Server owners can change the chance and the level; see [below](#for-server-owners).
 
@@ -21,15 +21,22 @@ The wound worsens every **3 minutes** you're online. Logging out pauses it.
 | 3. The shadow takes hold | As stage 2, plus Darkness and bouts of Wither I |
 | 4. Fading | As stage 2, plus Darkness and Wither II until treated. **This can kill you.** |
 
-Your action bar tells you when the wound worsens, and a faint grey smoke trails from you while you're wounded. Dying clears the wound.
+Your action bar tells you when the wound worsens, and a faint grey smoke trails from you while you're wounded.
+
+### Dying
+
+Dying **doesn't** cure the wound. You come back with it, and its timer starts over.
+
+- There's a 25% chance it eases by one stage. It never eases away completely: a stage 1 wound stays at stage 1.
+- A stage 4 wound always eases to stage 3, so you don't respawn only to fade again.
 
 ## Treatment
 
 | Treatment | Effect |
 |---|---|
-| A [Healer](Classes#healer)'s [Hands of the Healer](Powers#hands-of-the-healer) | Cures the wound completely |
 | **[Athelas](#athelas)** | Cures the wound completely |
 | **[Miruvor](Evenstar)** | Eases it by one stage and restarts the timer. A first-stage wound is cured |
+| A [Healer](Classes#healer)'s [Hands of the Healer](Powers#hands-of-the-healer) | **Holds it back:** restarts the timer, so it takes a full stage longer to worsen. It doesn't cure it. Each wounded player can be held back once every 10 minutes, by any Healer |
 
 ## Athelas
 
@@ -49,6 +56,7 @@ Settings are in `plugins/ArdanBorn/config.yml`, created on first start. Restart 
 morgul-wound:
   enabled: true
   chance: 0.10        # per melee hit from an eligible mob
+  servant-chance: 0.50 # per melee hit from a Servant of the Enemy or a Ringwraith
   min-level: 30       # LevelledMobs level needed to wound
   stage-minutes: 3    # online minutes before the wound worsens
 ```
