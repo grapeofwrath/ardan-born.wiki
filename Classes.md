@@ -2,9 +2,9 @@ Your **class** is the calling you follow. It is chosen second, in the `class` la
 
 | | Impact | Powers |
 |---|---|---|
-| [Warrior](#warrior) | Medium | 2 |
+| [Warrior](#warrior) | Medium | 3 |
 | [Ranger](#ranger) | Medium | 3 |
-| [Burglar](#burglar) | Low | 2 |
+| [Burglar](#burglar) | Low | 3 |
 | [Minstrel](#minstrel) | Medium | 2 |
 | [Defender](#defender) | Medium | 2 |
 | [Healer](#healer) | Low | 2 |
@@ -15,14 +15,15 @@ Your **class** is the calling you follow. It is chosen second, in the `class` la
 
 ## Warrior
 
-A veteran soldier of the free peoples. Your first blow lands hard, and your blade carries through to the next foe.
+A veteran soldier of the free peoples. Your first blow lands hard, your blade carries through to the next foe, and long years of war have made you tough.
 
 **Impact:** Medium · **Icon:** `diamond_sword` · **File:** `fighter.json`
 
 | Power | What it does | From |
 |---|---|---|
-| [First Strike](Powers#first-strike) | Your opening blow after 5 seconds without attacking deals 20% more damage. | ArdanBorn |
+| [First Strike](Powers#first-strike) | Your opening blow after 3 seconds without attacking deals 50% more damage. | ArdanBorn |
 | [Cleave](Powers#cleave) | Sword and axe blows carry through: a hostile mob next to your target takes half the damage. | ArdanBorn |
+| [Hardened Veteran](Powers#hardened-veteran) | Long years of war have toughened you. You have 2 extra hearts and are harder to knock back. | ArdanBorn |
 
 ## Ranger
 
@@ -33,19 +34,20 @@ A Dunadan-style wanderer of the wild lands. Your arrows fly true and reveal your
 | Power | What it does | From |
 |---|---|---|
 | [Endless Quiver](Powers#endless-quiver) | Arrows you shoot are never used up. | [Origins-Monsters](https://modrinth.com/plugin/origins-monsters) |
-| [Keen Tracker](Powers#keen-tracker) | Creatures struck by your arrows are revealed with Glowing for 5 seconds. | ArdanBorn |
+| [Hunt Prey](Powers#hunt-prey) | The last creature your arrow struck becomes your prey for 60 seconds: it glows, and you deal 20% more damage to it from any source. | ArdanBorn |
 | [Wayfarer](Powers#wayfarer) | Long roads are your home. A quarter of the time, you lose no hunger when you would have. | ArdanBorn |
 
 ## Burglar
 
-A quiet, quick-fingered scout. Strike from behind for extra harm and slip along unseen on soft feet.
+A quiet, quick-fingered scout. Strike the unwary from behind for extra harm, and slip along on soft feet where foes far off never see you.
 
 **Impact:** Low · **Icon:** `shears` · **File:** `rogue.json`
 
 | Power | What it does | From |
 |---|---|---|
-| [Backstab](Powers#backstab) | Melee hits from behind your target deal 35% more damage. | ArdanBorn |
+| [Backstab](Powers#backstab) | Melee hits from behind your target deal 35% more damage, or 50% more if it hasn't noticed you. | ArdanBorn |
 | [Quiet Steps](Powers#quiet-steps) | You move a little faster while sneaking. | ArdanBorn |
+| [Unseen](Powers#unseen) | While you sneak, hostile creatures more than 6 blocks away don't notice you. | ArdanBorn |
 
 ## Minstrel
 
@@ -55,7 +57,7 @@ Song was the first power in the world. Sound a horn to lift your companions, and
 
 | Power | What it does | From |
 |---|---|---|
-| [Song of Valor](Powers#song-of-valor) | Sound a Goat Horn to lift every player within 16 blocks (including you) with Speed for 20 seconds and Regeneration for 8 seconds. 60 second cooldown. | ArdanBorn |
+| [Songs of Power](Powers#songs-of-power) | Sound a Goat Horn to play the song its tune carries: rest, valor, seeking or the walking song from common horns, and courage, gathering, hope or Lúthien's lullaby from a screaming goat's. Songs reach players within 24 blocks. 90 second cooldown shared by all songs. | ArdanBorn |
 | [Silver Tongue](Powers#silver-tongue) | Villagers and wandering traders warm to you. Near them you gain Hero of the Village for cheaper trades. | ArdanBorn |
 
 ## Defender
@@ -77,29 +79,29 @@ The hands of the king are the hands of a healer. Cure the poisoned and wounded w
 
 | Power | What it does | From |
 |---|---|---|
-| [Hands of the Healer](Powers#hands-of-the-healer) | Sneak and right-click an ally with an empty hand to grant Regeneration II and cure Poison and Wither (15s cooldown). Do the same in the air to heal yourself (45s). | ArdanBorn |
+| [Hands of the Healer](Powers#hands-of-the-healer) | Sneak and right-click an ally with an empty hand to grant Regeneration II and cure Poison, Wither and a Morgul wound (15s cooldown). Do the same in the air to channel healing light: you and players within 8 blocks heal 3 hearts, and the undead nearby are seared (60s). | ArdanBorn |
 | [Healing Presence](Powers#healing-presence) | Your presence mends those around you. Every 10 seconds, you and every player within 6 blocks heal 1 heart. | ArdanBorn |
 
 ## Loremaster
 
-A student of the deep lore, bearing a staff of light. Hold the shadow at bay and recover your strength through stillness.
+A student of the deep lore, bearing a staff of light. Smite the shadow and hold it at bay and recover your strength through stillness.
 
 **Impact:** Medium · **Icon:** `blaze_rod` · **File:** `wizard.json`
 
 | Power | What it does | From |
 |---|---|---|
-| [Light of the Staff](Powers#light-of-the-staff) | Right-click with a Blaze Rod as your staff to drive back the shadow: hostile creatures within 6 blocks are thrown back and revealed, and the undead are set alight. 20 second cooldown. | ArdanBorn |
+| [Light of the Staff](Powers#light-of-the-staff) | Right-click with a Blaze Rod as your staff to drive back the shadow: hostile creatures within 6 blocks take 3 hearts of damage and are thrown back and revealed, and the undead take double and are set alight. 15 second cooldown. | ArdanBorn |
 | [Healing Focus](Powers#healing-focus) | When standing still you focus your energy to regenerate health. | [Origins-Magic](https://modrinth.com/plugin/origins-magic) |
 
 ## Beastfriend
 
-Like Beren and Luthien, a friend to wild things. Beasts do not trouble you, and Huan the hound of Valinor answers your call.
+Like Beren and Luthien, a friend to wild things. Beasts do not trouble you, the animals in your care are hardy, and Huan the hound of Valinor answers your call.
 
 **Impact:** Low · **Icon:** `bone` · **File:** `druid.json`
 
 | Power | What it does | From |
 |---|---|---|
-| [Friend of Beasts](Powers#friend-of-beasts) | Wolves, bees, bears, llamas and other wild beasts will not pick you as a target unless you strike first. | ArdanBorn |
+| [Friend of Beasts](Powers#friend-of-beasts) | Wild beasts such as wolves, bees and bears won't pick you as a target unless you strike first. Your tamed animals take half damage and heal 1 heart every 10 seconds while near you. | ArdanBorn |
 | [Call of Huan](Powers#call-of-huan) | Right-click with a bone to call Huan, the great hound of Valinor, to your side for 60 seconds. 3 minute cooldown. | ArdanBorn |
 
 ## Herbalist
@@ -122,4 +124,4 @@ A smith in the tradition of Aule and Feanor. Your own work mends itself, and eve
 | Power | What it does | From |
 |---|---|---|
 | [Mending Craft](Powers#mending-craft) | Your own good work endures. Your held item and worn armor slowly repair themselves (1 durability every 10 seconds). | ArdanBorn |
-| [Smith's Mark](Powers#smiths-mark) | Your work is made to last: tools, weapons and armor you craft start with Unbreaking I. Twice each full moon, a tool or weapon forged under its open sky also gains an enchantment beyond its usual maximum, by up to 5 levels. | ArdanBorn |
+| [Smith's Mark](Powers#smiths-mark) | Only you can inscribe Cirth runes onto weapons and tools. Twice each full moon, a tool or weapon you forge under its open sky gains an enchantment beyond its usual maximum, by up to 5 levels. | ArdanBorn |

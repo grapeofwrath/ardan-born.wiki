@@ -37,10 +37,12 @@ Dwarves fight best with the axe. Your axe blows deal 20% more damage and briefly
 
 ### Backstab
 
-Melee hits from behind your target deal 35% more damage.
+Melee hits from behind your target deal 35% more damage, or 50% more if it hasn't noticed you.
 
 - ×1.35 damage on melee hits when you face the same way as your target, within about 60°: in other words, from behind.
+- ×1.5 instead if the target is a mob that isn't targeting you: it hasn't noticed you, or it's chasing someone else.
 - Critical-hit particles show when it lands.
+- Pairs with [Unseen](#unseen): sneak up on a mob that hasn't seen you for the bigger bonus.
 
 `ardanborn:backstab` · from ArdanBorn · used by [Burglar](Classes#burglar)
 
@@ -158,10 +160,10 @@ Arrows you shoot are never used up.
 
 ### First Strike
 
-Your opening blow after 5 seconds without attacking deals 20% more damage.
+Your opening blow after 3 seconds without attacking deals 50% more damage.
 
-- Your first melee hit after 5 seconds without attacking deals ×1.2 damage.
-- Every melee hit that lands restarts the 5-second timer.
+- Your first melee hit after 3 seconds without attacking deals ×1.5 damage.
+- Every melee hit that lands restarts the 3-second timer.
 
 `ardanborn:first_strike` · from ArdanBorn · used by [Warrior](Classes#warrior)
 
@@ -185,10 +187,13 @@ Luck follows Hobbits about. You have a permanent Luck effect, improving fishing 
 
 ### Friend of Beasts
 
-Wolves, bees, bears, llamas and other wild beasts will not pick you as a target unless you strike first.
+Wild beasts such as wolves, bees and bears won't pick you as a target unless you strike first. Your tamed animals take half damage and heal 1 heart every 10 seconds while near you.
 
 - Wolves, bees, polar bears, llamas, trader llamas, pandas and goats won't target you on their own.
 - If you hit one, it can fight back as normal.
+- Every animal you've tamed (wolves, cats, parrots, horses, donkeys, mules, llamas, camels…) takes ×0.5 damage from any source while you're online, wherever it is. Void and `/kill` damage aren't reduced.
+- Every 10 seconds, your tamed animals within 16 blocks heal 1 heart, with a few heart particles. Pets at full health are skipped.
+- [Huan](#call-of-huan) counts as your pet, so he gets both.
 
 `ardanborn:gentle_friend` · from ArdanBorn · used by [Beastfriend](Classes#beastfriend)
 
@@ -224,13 +229,23 @@ Living things flourish around you. Crops, berries and saplings within 5 blocks g
 
 ### Hands of the Healer
 
-Sneak and right-click an ally with an empty hand to grant Regeneration II and cure Poison and Wither (15s cooldown). Do the same in the air to heal yourself (45s).
+Sneak and right-click an ally with an empty hand to grant Regeneration II and cure Poison, Wither and a Morgul wound (15s cooldown). Do the same in the air to channel healing light: you and players within 8 blocks heal 3 hearts, and the undead nearby are seared (60s).
 
-- **Heal an ally:** sneak and right-click a player with an empty main hand. They get Regeneration II for 8 seconds and are cured of Poison and Wither. 15-second cooldown.
-- **Heal yourself:** sneak and right-click the air with an empty hand. Same effect, 45-second cooldown.
+- **Heal an ally:** sneak and right-click a player with an empty main hand. They get Regeneration II for 8 seconds and are cured of Poison, Wither and a [Morgul wound](Morgul-Wound). 15-second cooldown.
+- **Channel:** sneak and right-click the air with an empty hand. You and every player within 8 blocks instantly heal 3 hearts, and undead within 8 blocks take 3 hearts of magic damage. 60-second cooldown.
+- Channel's healing counts as magic, so a Peredhil's [Healer of Imladris](#healer-of-imladris) makes it heal 4.5 hearts for them. It doesn't cure Poison or Wither; the ally touch does.
 - The two cooldowns are separate, and your action bar shows the time left.
 
 `ardanborn:kings_hands` · from ArdanBorn · used by [Healer](Classes#healer)
+
+### Hardened Veteran
+
+Long years of war have toughened you. You have 2 extra hearts and are harder to knock back.
+
+- +2 max hearts (4 health), always. The new hearts start empty and fill as you heal.
+- +25% knockback resistance, so hits push you back less. Stacks with netherite armor's own resistance.
+
+`ardanborn:hardened_veteran` · from ArdanBorn · used by [Warrior](Classes#warrior)
 
 ### Healer of Imladris
 
@@ -279,6 +294,17 @@ When a blow would leave you below 30% health, you gain Resistance and Regenerati
 
 `ardanborn:last_stand` · from ArdanBorn · used by [Edain (Man)](Ancestries#edain-man)
 
+### Hunt Prey
+
+The last creature your arrow struck becomes your prey for 60 seconds: it glows, and you deal 20% more damage to it from any source.
+
+- The last mob your arrow hit is your **prey** for 60 seconds: it glows (visible through walls), and you deal ×1.2 damage to it from any source, arrows and melee alike.
+- A new arrow hit on another mob moves the mark there; the old prey stops glowing.
+- The arrow that marks a mob gets the bonus only if that mob was already your prey.
+- Players are never marked.
+
+`ardanborn:keen_tracker` · from ArdanBorn · used by [Ranger](Classes#ranger)
+
 ### Iron Stomach
 
 Spoiled and foul food cannot harm you. Rotten flesh, spider eyes, poisonous potatoes and the like give no bad effects.
@@ -287,15 +313,6 @@ Spoiled and foul food cannot harm you. Rotten flesh, spider eyes, poisonous pota
 - Effects from potions or mobs still apply.
 
 `ardanborn:iron_stomach` · from ArdanBorn · used by [Uruk-hai (Orc)](Ancestries#uruk-hai-orc)
-
-### Keen Tracker
-
-Creatures struck by your arrows are revealed with Glowing for 5 seconds.
-
-- Mobs hit by your arrows glow for 5 seconds, visible through walls.
-- Players aren't marked.
-
-`ardanborn:keen_tracker` · from ArdanBorn · used by [Ranger](Classes#ranger)
 
 ### Leaf-walker
 
@@ -318,11 +335,12 @@ The waybread of the Elves: bread fills you completely and briefly heals you. Onc
 
 ### Light of the Staff
 
-Right-click with a Blaze Rod as your staff to drive back the shadow: hostile creatures within 6 blocks are thrown back and revealed, and the undead are set alight. 20 second cooldown.
+Right-click with a Blaze Rod as your staff to drive back the shadow: hostile creatures within 6 blocks take 3 hearts of damage and are thrown back and revealed, and the undead take double and are set alight. 15 second cooldown.
 
-- Right-click with a blaze rod. Every hostile mob within 6 blocks is knocked away from you and glows for 5 seconds.
-- Undead among them are set on fire for 4 seconds.
-- 20-second cooldown, shown on your action bar.
+- Right-click with a blaze rod. Every hostile mob within 6 blocks takes 3 hearts of magic damage, is knocked away from you and glows for 5 seconds.
+- Undead among them take 6 hearts instead and are set on fire for 4 seconds.
+- The damage is magic, so it ignores armor and melee bonuses such as [Wrath of the Noldor](#wrath-of-the-noldor) don't apply. Kills still count as yours.
+- 15-second cooldown, shown on your action bar.
 
 `ardanborn:wizard_staff` · from ArdanBorn · used by [Loremaster](Classes#loremaster)
 
@@ -446,19 +464,18 @@ You're only one block tall, half the height of most folk.
 
 ### Smith's Mark
 
-Your work is made to last: tools, weapons and armor you craft start with Unbreaking I. Twice each full moon, a tool or weapon forged under its open sky also gains an enchantment beyond its usual maximum, by up to 5 levels.
+Only you can inscribe Cirth runes onto weapons and tools. Twice each full moon, a tool or weapon you forge under its open sky gains an enchantment beyond its usual maximum, by up to 5 levels.
 
-- **Always:** tools, weapons, armor and anything else that can take Unbreaking (shields, bows, fishing rods, shears, flint and steel…) come out of your crafting grid with **Unbreaking I**.
-- **Under a full moon:** a tool or weapon crafted at night during a full moon, in the Overworld, while you stand under open sky (nothing at all overhead), is also **enchanted beyond the usual maximum**, twice per full moon.
-  - Tools and weapons are pickaxes, axes, shovels, hoes, swords, spears, maces, bows, crossbows, tridents and fishing rods. Armor only gets the Unbreaking.
-  - Every moonlit enchantment starts one level above its vanilla maximum and goes up to **5 levels above it**: Sharpness VI–X, Fortune IV–VIII, Knockback III–VII, Fire Aspect III–VII. Lower levels are likelier; for Fortune, IV is 5 times as likely as VIII.
+- **Cirth runes:** only a Smith can inscribe runes onto weapons and tools at a smithing table. Anyone can craft the rune-stones and bring them to you. See the [Cirth Runes](Cirth-Runes) page.
+- **Under a full moon:** a tool or weapon crafted at night during a full moon, in the Overworld, while you stand under open sky (nothing at all overhead), is **enchanted beyond the usual maximum**, twice per full moon.
+  - Tools and weapons are pickaxes, axes, shovels, hoes, swords, spears, maces, bows, crossbows, tridents and fishing rods. Armor isn't blessed.
+  - Every moonlit enchantment starts one level above its vanilla maximum and goes up to **5 levels above it**: Sharpness VI–X, Fortune IV–VIII, Unbreaking IV–VIII, Knockback III–VII, Fire Aspect III–VII. Lower levels are likelier; for Fortune, IV is 5 times as likely as VIII.
   - Quick Charge and Lure stop at V, because higher levels break crossbows and fishing.
-  - Unbreaking can be drawn too, raising the baseline Unbreaking I to IV–VIII.
   - The roll shows in the result slot before you take the item, and taking the ingredients out and putting them back gives the same roll. Each item you take rolls a new one.
-  - **Twice per full moon.** Each moonlit item you take counts, and your action bar shows how many are left. The count is tracked on your character, so logging out or a restart doesn't reset it, and it starts over at the next full moon. After the second, crafting gives only Unbreaking I until then.
+  - **Twice per full moon.** Each moonlit item you take counts, and your action bar shows how many are left. The count is tracked on your character, so logging out or a restart doesn't reset it, and it starts over at the next full moon. After the second, crafting is ordinary until then.
   - Moonlit items must be taken one click at a time; shift-click is refused for them so it can't forge several at once (the preview would show the blessing on each).
   - Check the moon in the sky, or with `/time query day` (full moon when the day divided by 8 leaves 0).
-- Unbreaking I shows in the result slot and works with shift-click crafting. Crafter blocks don't apply it, since no player is crafting.
+  - Crafter blocks never bless an item, since no player is crafting.
 
 **How many enchantments**
 
@@ -491,15 +508,33 @@ You move so softly that Sculk Sensors never notice you walking or eating.
 
 `magicorigins:silent` · from [Origins-Magic](https://modrinth.com/plugin/origins-magic) · used by [Hobbit (Halfling)](Ancestries#hobbit-halfling), [Sindar (Wood Elf)](Ancestries#sindar-wood-elf)
 
-### Song of Valor
+### Songs of Power
 
-Sound a Goat Horn to lift every player within 16 blocks (including you) with Speed for 20 seconds and Regeneration for 8 seconds. 60 second cooldown.
+Sound a Goat Horn to play the song its tune carries: rest, valor, seeking or the walking song from common horns, and courage, gathering, hope or Lúthien's lullaby from a screaming goat's. Songs reach players within 24 blocks. 90 second cooldown shared by all songs.
 
-- Use any goat horn. You and every player within 16 blocks get Speed I for 20 seconds and Regeneration I for 8 seconds.
-- 60-second cooldown, shown on your action bar.
-- Hearing the horn isn't required; range is measured from you.
+- Use a goat horn. The song depends on the horn's tune. "Allies" means you and every player within 24 blocks.
+- One 90-second cooldown covers every song, shown on your action bar. The song's name shows when you play it.
+- Hearing the horn isn't required; range is measured from you. Custom horns such as the Horn of Gondor don't play songs.
 
-`ardanborn:song_of_valor` · from ArdanBorn · used by [Minstrel](Classes#minstrel)
+**Common songs** (horns from goats ramming trees and stone)
+
+| Horn | Song | Effect |
+|---|---|---|
+| Ponder | Song of Rest | Allies: Regeneration I for 12s |
+| Sing | Song of Valor | Allies: Speed I for 20s and Regeneration I for 8s |
+| Seek | Song of Seeking | Monsters within 32 blocks glow for 10s |
+| Feel | The Walking Song | Allies: +3 hunger and Speed I for 30s |
+
+**Greater songs** (horns from screaming goats)
+
+| Horn | Song | Effect |
+|---|---|---|
+| Admire | Song of Courage | Allies: Strength I for 15s and Resistance I for 8s |
+| Call | Gathering Call | Allies: Speed II and Jump Boost I for 15s |
+| Yearn | Song of Hope | Allies: Poison, Wither, Weakness, Slowness, Mining Fatigue, Hunger, Blindness and Darkness are cleared, then Regeneration I for 5s |
+| Dream | Lullaby of Lúthien | Monsters within 10 blocks: Slowness IV for 5s, and they forget who they were chasing |
+
+`ardanborn:songs_of_power` · from ArdanBorn · used by [Minstrel](Classes#minstrel)
 
 ### Spoils of Victory
 
@@ -588,6 +623,16 @@ The Eldar do not sicken as Men do. You are immune to Poison and Hunger effects.
 - Other harmful effects such as Wither, Weakness and Slowness still apply.
 
 `ardanborn:eldar_body` · from ArdanBorn · used by [Noldor (High Elf)](Ancestries#noldor-high-elf), [Peredhil (Half-elf)](Ancestries#peredhil-half-elf)
+
+### Unseen
+
+While you sneak, hostile creatures more than 6 blocks away don't notice you.
+
+- While you sneak, hostile mobs more than 6 blocks away can't pick you as a target.
+- Within 6 blocks they notice you as normal, and a mob you hit can always fight back.
+- It stops mobs from noticing you; one that's already chasing you may keep chasing after you start sneaking.
+
+`ardanborn:unseen` · from ArdanBorn · used by [Burglar](Classes#burglar)
 
 ### Wayfarer
 

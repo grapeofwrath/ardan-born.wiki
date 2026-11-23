@@ -17,6 +17,8 @@ Some origins use powers from these Origins-Reborn addons. If an addon is missing
 | [Origins-Mobs](https://modrinth.com/plugin/origins-mobs) | 1.0.41 | Beastfriend, Beorning, Great Eagle, Healer, Herbalist |
 | [Origins-Monsters](https://modrinth.com/plugin/origins-monsters) | 1.2.3 | Ranger |
 
+[LevelledMobs](https://modrinth.com/plugin/levelledmobs) is also optional. If it's installed, mob levels decide which undead can inflict a [Morgul wound](Morgul-Wound); see [Settings](#settings).
+
 ## What happens on startup
 
 - ArdanBorn copies its origins into `plugins/ArdanBorn/origins/`. Existing files are never overwritten, and deleted ones come back.
@@ -26,6 +28,33 @@ Some origins use powers from these Origins-Reborn addons. If an addon is missing
 - It rewords some powers from Origins-Reborn and its addons in `plugins/Origins-Reborn/translations.yml` (for example, Spectral becomes Soft-footed). It only changes entries that are missing or still have the original wording, so your own edits stay. The new wording also shows on stock origins that share those powers.
 
 **Updating:** because existing origin files are never overwritten, delete an origin's file from `plugins/ArdanBorn/origins/` to get its new version after an update.
+
+## Settings
+
+`plugins/ArdanBorn/config.yml` is created on first start. Restart the server after changing it.
+
+```yaml
+morgul-wound:
+  enabled: true
+  chance: 0.10        # per melee hit from an eligible mob
+  min-level: 30       # LevelledMobs level needed to wound
+  stage-minutes: 3    # online minutes before the wound worsens
+```
+
+See [Morgul Wound](Morgul-Wound#for-server-owners) for what these do.
+
+`plugins/ArdanBorn/rings.yml` tracks the unique [Rings of Power](Rings-of-Power#unique-rings). Don't edit it while the server is running.
+
+## Loot refills
+
+The [Rings of Power](Rings-of-Power) are found in ancient city, stronghold and bastion chests. Chests that have been looted stay empty unless you turn on Paper's loot refills in `config/paper-world-defaults.yml`:
+
+```yaml
+lootables:
+  auto-replenish: true
+```
+
+Looted chests then refill between `refresh-min` and `refresh-max` after being looted (12 hours to 2 days by default). This is a Paper feature; no plugin is needed.
 
 ## Hiding origins
 
